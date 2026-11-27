@@ -1,5 +1,6 @@
 .venv/
 models/
 logs/
+private/
 __pycache__/
 *.py[cod]
