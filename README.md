@@ -8,6 +8,8 @@
 
 Repository: <https://github.com/S0hanbd/typejet-chrome-voice-typing.git>
 
+Full technical documentation — features, architecture, UML, and DFD diagrams: [`documentation.md`](documentation.md).
+
 ---
 
 ## Why TypeJet
