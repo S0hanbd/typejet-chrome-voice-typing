@@ -1,0 +1,7 @@
+# Fast local speech-to-text engine (CTranslate2, CPU int8 by default).
+faster-whisper==1.2.1
+
+# Local API.
+fastapi==0.165.0
+uvicorn[standard]==0.54.0
+python-multipart==0.0.34

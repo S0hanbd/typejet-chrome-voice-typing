@@ -1,0 +1,14 @@
+body { padding: 28px 0; }
+.app.settings { width: 648px; max-width: calc(100% - 32px); margin: 0 auto; }
+
+@media (max-width: 520px) {
+  body { padding: 12px 0; }
+  .app.settings { max-width: 100%; border-radius: 12px; }
+  .settings .brandbar, .settings .main, .settingfoot { padding-left: 16px; padding-right: 16px; }
+  .settings .row { gap: 8px; }
+  .console { padding: 16px; }
+  .settings .row .btn, .settings .row .quietbtn { font-size: 12px; }
+  .settings .section { margin-top: 18px; }
+  .settings .main { padding-top: 18px; }
+  .settings h1 { font-size: 28px; }
+}

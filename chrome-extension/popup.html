@@ -1,0 +1,64 @@
+<!doctype html>
+<html lang="en">
+<head>
+  <meta charset="utf-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1">
+  <title>TypeJet Voice Typing</title>
+  <link rel="stylesheet" href="ui.css">
+  <link rel="stylesheet" href="popup.css">
+</head>
+<body>
+  <svg class="sprite" xmlns="http://www.w3.org/2000/svg" aria-hidden="true"><defs>
+    <symbol id="i-device" viewBox="0 0 24 24"><rect x="3" y="4.5" width="18" height="12" rx="1.8"/><path d="M2.5 19h19"/></symbol>
+    <symbol id="i-gear" viewBox="0 0 24 24"><path d="M10 3h4l.6 2.3 1.7 1 2.4-.6 2 3.4-1.7 1.8v2.2l1.7 1.8-2 3.4-2.4-.6-1.7 1L14 21h-4l-.6-2.3-1.7-1-2.4.6-2-3.4L5 13.1v-2.2L3.3 9.1l2-3.4 2.4.6 1.7-1z"/><circle cx="12" cy="12" r="3"/></symbol>
+    <symbol id="i-copy" viewBox="0 0 24 24"><rect x="8" y="8" width="12.5" height="13" rx="2"/><path d="M15.5 8V5a2 2 0 0 0-2-2H5a2 2 0 0 0-2 2v8.5a2 2 0 0 0 2 2h3"/></symbol>
+    <symbol id="i-refresh" viewBox="0 0 24 24"><path d="M20 5v5h-5"/><path d="M19.3 9a7.7 7.7 0 1 0 .3 5.4"/></symbol>
+    <symbol id="i-unplug" viewBox="0 0 24 24"><path d="m5 19 3-3m-2.5-4.5 7 7m-5.8-5.8L5 14.5a3.2 3.2 0 0 0 4.5 4.5l1.8-1.7M19 5l-3 3m-4.5-2.5 7 7m-5.8-5.8L14.5 5a3.2 3.2 0 1 1 4.5 4.5l-1.7 1.8M3 4l2 2m14 12 2 2"/></symbol>
+    <symbol id="i-mic" viewBox="0 0 24 24"><rect x="9" y="2.5" width="6" height="12" rx="3"/><path d="M5.5 10.5v1a6.5 6.5 0 0 0 13 0v-1M12 18v3M9 21h6"/></symbol>
+    <symbol id="i-micOff" viewBox="0 0 24 24"><path d="m3 3 18 18M9 9v2a3 3 0 0 0 5 2.2M9.1 4.8A3 3 0 0 1 15 5v5M5.5 10.5v1A6.5 6.5 0 0 0 17 15.7M18.5 10.5v1M12 18v3M9 21h6"/></symbol>
+  </defs></svg>
+
+  <section class="app popup" aria-label="TypeJet popup">
+    <header class="brandbar">
+      <div class="brand">
+        <span class="mark" aria-hidden="true"><i></i><i></i><i></i><i></i><i></i></span>
+        <div class="brandtext"><span class="wordmark">TypeJet</span><span class="descriptor">Voice typing</span></div>
+      </div>
+      <button id="goSettings" class="iconbtn" type="button" aria-label="Open settings" title="Open settings">
+        <svg class="ico" aria-hidden="true"><use href="#i-gear"></use></svg>
+      </button>
+    </header>
+
+    <div class="inner">
+      <div class="console" id="console"></div>
+      <section class="transcript" aria-labelledby="transcriptTitle">
+        <div class="t-head">
+          <h3 id="transcriptTitle">Last transcript</h3>
+          <button class="quietbtn" id="copyText" type="button">
+            <svg class="ico" aria-hidden="true"><use href="#i-copy"></use></svg>
+            <span>Copy</span>
+          </button>
+        </div>
+        <p class="transcript-body" id="transcript"></p>
+        <p class="meta" id="metadata"></p>
+        <p class="reply" id="delivery"></p>
+      </section>
+    </div>
+
+    <div class="quietfooter">
+      <svg class="ico" aria-hidden="true"><use href="#i-device"></use></svg>
+      <span id="popupPrivacy">Audio stays on this device</span>
+    </div>
+  </section>
+
+  <div class="sr" id="announce" aria-live="polite"></div>
+  <dialog id="guide" aria-labelledby="dialogTitle">
+    <h2 id="dialogTitle"></h2>
+    <p id="dialogText"></p>
+    <div class="dialogactions"><button class="btn darkbtn" id="closeGuide" type="button">Done</button></div>
+  </dialog>
+
+  <script src="settings.js"></script>
+  <script src="popup.js"></script>
+</body>
+</html>
